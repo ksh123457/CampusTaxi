@@ -43,3 +43,7 @@ Use 7400 for the corresponding Large demo ride. Update status, updatedAt and not
 The reservation lookup handles an empty Firebase response without treating it as a Retrofit null-body error. The Account screen switch configuration was corrected to prevent a crash. The final project must be built from the updated local source.
 
 The recorded demonstration covers login, route preview, booking, dispatcher state changes reflected in the app, simulated payment, receipt reopening, accepted cancellation and account registration/sign-out. The submitted test results are generated from the local Gradle reports. See the remaining issues file for checks not fully evidenced.
+
+## Demonstration Video
+
+[Watch the Campus Taxi Demo on YouTube](https://youtu.be/3QCYJeEeAoI)
